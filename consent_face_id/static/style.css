@@ -1,0 +1,20 @@
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f1ea; color: #1f2a2e; }
+main { max-width: 34rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+h1 { font-size: 1.6rem; margin: 0 0 .3rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.lead { margin: 0 0 1rem; }
+.message { background: #1f2a2e; color: #f4f1ea; padding: .7rem .9rem; border-radius: .5rem; }
+section { background: #fff; border-radius: .6rem; padding: 1rem; margin-top: 1rem; }
+label { display: block; margin: .6rem 0; }
+label.check { display: flex; gap: .6rem; align-items: flex-start; }
+input:not([type=checkbox]) { display: block; width: 100%; box-sizing: border-box; padding: .55rem; font-size: 1rem; margin-top: .25rem; }
+button { font-size: 1rem; padding: .6rem 1rem; border: 0; border-radius: .5rem; background: #0b6b5d; color: #fff; cursor: pointer; margin: .3rem .4rem 0 0; }
+button.quiet { background: #d9d4c7; color: #1f2a2e; }
+li { display: flex; justify-content: space-between; align-items: center; padding: .3rem 0; }
+@media (prefers-color-scheme: dark) {
+  body { background: #151b1d; color: #e9e6df; }
+  section { background: #20292c; }
+  .message { background: #e9e6df; color: #151b1d; }
+  button.quiet { background: #37444a; color: #e9e6df; }
+}

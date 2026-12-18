@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "consent_face_id"
+version = "0.1.0"
+description = "Local face recognition for Reachy Mini that only knows people who enrolled themselves"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "reachy-mini",
+    "numpy",
+    "opencv-python-headless>=4.9",
+    "huggingface_hub",
+]
+keywords = ["reachy-mini-app"]
+
+[project.entry-points."reachy_mini_apps"]
+consent_face_id = "consent_face_id.main:ConsentFaceId"
+
+[tool.setuptools]
+package-dir = { "" = "." }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+consent_face_id = ["**/*"] # Also include all non-.py files

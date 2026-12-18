@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consent Face ID</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<main>
+<h1>Consent Face ID</h1>
+<p class="lead">Reachy only recognises people who enrolled themselves. Stored: a name and numbers. Never images.</p>
+<p id="message" class="message">Connecting ...</p>
+
+<section>
+<h2>Who Reachy sees right now</h2>
+<p id="seen">-</p>
+</section>
+
+<section>
+<h2>Enroll yourself</h2>
+<p>Stand in front of Reachy, with light on your face.</p>
+<label>Your name <input id="name" maxlength="40" autocomplete="off"></label>
+<label class="check"><input type="checkbox" id="consent"> I am the person in front of the camera and I agree that Reachy stores numbers that describe my face on this device.</label>
+<button id="enroll">Enroll me</button>
+</section>
+
+<section>
+<h2>Enrolled people</h2>
+<ul id="people"></ul>
+<button id="forgetAll" class="quiet">Forget everyone</button>
+<button id="pause" class="quiet">Pause / resume</button>
+</section>
+</main>
+<script src="static/main.js"></script>
+</body>
+</html>
